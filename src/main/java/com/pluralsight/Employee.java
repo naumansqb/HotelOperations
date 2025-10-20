@@ -14,6 +14,11 @@ public class Employee {
         this.payRate = payRate;
         this.hoursWorked = hoursWorked;
     }
+
+    public String getName() {
+        return name;
+    }
+
     public double getRegularHours(){
         if(hoursWorked > 40){
             return 40;
